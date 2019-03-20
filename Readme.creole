@@ -1,0 +1,17 @@
+#APP1 - Aprendendo Inglês: Aqui você será introduzido ao universo do framework Angular 4. Vamos criar nosso primeiro projeto que consiste em uma aplicação de tradução de frases. Ao longo do desenvolvimento desse projeto vamos aprender:
+
+Como iniciar projetos Angular 4 via Angular-CLI
+
+Como a SPA é iniciada no browser
+
+Como criar componentes
+
+Como integrar o Bootstrap 4 ao projeto (para criar aplicações responsivas)
+
+Databinding (string interpolation, property binding e event binding)
+
+LifeCicly Hooks (ngOnInit, ngOnChanges, ngOnDestroy)
+
+Diretivas (ngFor e ngIf)
+
+@Input e @Output
